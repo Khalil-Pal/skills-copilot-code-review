@@ -1,0 +1,5 @@
+# GitHub CODEOWNERS file
+# This file designates reviewers for pull requests
+
+# All files in the repository
+* @copilot
